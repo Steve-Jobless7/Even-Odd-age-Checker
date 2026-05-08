@@ -1,7 +1,7 @@
 try:
     age = int(input("Enter your age: "))
     if age < 18:
-        print("Error: Please enter a valid age.")
+        print("Please enter a valid age.")
     else:
         print("Age entered is valid.")
         if age % 2 == 0:
