@@ -10,4 +10,4 @@ try:
             print("The age is Odd.")
 
 except ValueError:
-    print("Error: Please enter a numeric value.")
+    print("Error: Enter a number.")
